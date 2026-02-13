@@ -15,6 +15,7 @@ public class LoggingAspect {
     public void beforeMethod(JoinPoint joinPoint) {
         System.out.println("LOGGING : Method started -> "
                 + joinPoint.getSignature().getName());
+   
     }
 
     // After service method execution
